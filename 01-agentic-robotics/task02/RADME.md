@@ -93,9 +93,21 @@ The Harness validates tool calls before execution.
 
 只有全部检查通过后，工具调用才会进入执行阶段。
 
+![Four-stage Gating](./gate-checks.svg)
+
+*Figure 1. Four-stage entry gating mechanism.*
+
+*Source: Datawhale Agentic Robotics, Experiment 2.*
+
 ---
 
 ## 5. Experiments | 对照实验
+
+![Collision Analysis](./silent-collisions.svg)
+
+*Figure 2. Two examples of invalid tool calls.*
+
+*Source: Datawhale Agentic Robotics, Experiment 2.*
 
 ### Case 3 — Invalid Parameter
 
@@ -108,6 +120,12 @@ The Harness validates tool calls before execution.
 调用参数：
 
     move_gripper(x=0.1447, y=-0.095, z=0.0, yaw=1.5731)
+
+![Case 3 Simulation](./case_3_gating_off.gif)
+
+*Figure 3. Gripper collision caused by an invalid target height.*
+
+*Simulation reproduced locally.*
 
 | Metric | Gating OFF | Gating ON |
 |---|---|---|
@@ -137,6 +155,12 @@ The Harness validates tool calls before execution.
 调用参数：
 
     move_gripper(x=0.1447, y=-0.095, z=0.012, yaw=1.5731)
+![Gating Comparison](./opening-gate.gif)
+
+*Figure 4. Comparison between disabled and enabled entry gating.*
+
+*Source: Datawhale Agentic Robotics, Experiment 2.*
+
 
 | Metric | Gating OFF | Gating ON |
 |---|---|---|
