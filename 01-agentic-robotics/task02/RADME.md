@@ -89,7 +89,7 @@ The Harness validates tool calls before execution.
 1. Tool Name Validation — 工具名称检查（此工具是否存在？）
 2. Argument Structure Validation — 参数结构检查（参数是否漏填，多填参数？）
 3. Parameter Range Validation — 参数取值检查（参数值是否越界？）
-4. Precondition Validation — 执行前提检查是否允许执行？）
+4. Precondition Validation — 执行前提检查（是否允许执行？）
 
 只有全部检查通过后，工具调用才会进入执行阶段。
 
