@@ -17,7 +17,7 @@
 本次实验通过 SO-101 机械臂叠放积木的仿真实验，
 探索执行结果与实际任务目标之间的差异，
 并学习如何利用独立评分器与执行记录分析失败原因。
-Separation of Exrcution and Evaluation
+Separation of Execution and Evaluation
 
 ## 2. Experimental Setup | 实验环境
 

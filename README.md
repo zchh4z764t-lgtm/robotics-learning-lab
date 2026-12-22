@@ -24,10 +24,10 @@ Based on Datawhale's Agentic Robotics course.
 
 | Task | Topic | Status |
 |------|-------|--------|
-| 01 | Environment Setup & Evaluation | 🟡 In Progress |
-| 02 | Tools & Gating | ⚪ Planned |
-| 03 | Orchestration | ⚪ Planned |
-| 04 | Monitoring & Recovery | ⚪ Planned |
+| 01 | Environment Setup & Evaluation | ✅ Done |
+| 02 | Tools & Gating | ✅ Done |
+| 03 | Orchestration | ✅ Done |
+| 04 | Monitoring & Recovery | ✅ Done |
 | 05 | Memory | ⚪ Planned |
 | 06 | Hierarchical Systems | ⚪ Planned |
 
